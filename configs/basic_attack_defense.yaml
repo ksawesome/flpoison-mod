@@ -1,0 +1,47 @@
+seed: 4
+
+# ===== Basic configuration =====
+epochs: 30
+algorithm: FedAvg
+optimizer: SGD
+momentum: 0.9
+weight_decay: 5.0e-4
+
+lr_scheduler: MultiStepLR
+milestones: [20]
+
+num_clients: 5
+batch_size: 512
+learning_rate: 0.02
+local_epochs: 1
+
+model: resnet18
+dataset: CIFAR10
+distribution: iid
+
+im_iid_gamma: 0.01
+tail_cls_from: 4
+dirichlet_alpha: 0.5
+cache_partition: True
+
+gpu_idx: [0]
+num_workers: 4
+record_time: False
+
+# ===== Attack configuration =====
+num_adv: 0.2
+
+attack: Gaussian
+defense: TrimmedMean
+
+attacks:
+    - attack: Gaussian
+      attack_params:
+          noise_mean: 0
+          noise_std: 0.3
+
+# ===== Defense configuration =====
+defenses:
+    - defense: TrimmedMean
+      defense_params:
+          beta: 0.1

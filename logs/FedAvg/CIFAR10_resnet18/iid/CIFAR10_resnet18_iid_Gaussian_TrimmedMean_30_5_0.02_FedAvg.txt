@@ -1,0 +1,38 @@
+seed: 4, epochs: 30, algorithm: FedAvg, optimizer: SGD, momentum: 0.9, weight_decay: 0.0005, lr_scheduler: MultiStepLR, milestones: [20], num_clients: 5, batch_size: 512, learning_rate: 0.02, local_epochs: 1, model: resnet18, dataset: CIFAR10, distribution: iid, im_iid_gamma: 0.01, tail_cls_from: 4, dirichlet_alpha: 0.5, cache_partition: True, gpu_idx: [0], num_workers: 4, record_time: False, num_adv: 1, attack: Gaussian, defense: TrimmedMean, attack_params: {'noise_mean': 0, 'noise_std': 0.3}, defense_params: {'beta': 0.1}, benchmark: False, num_training_sample: 50000, num_channels: 3, num_classes: 10, mean: (0.4914, 0.4822, 0.4465), std: (0.247, 0.243, 0.261), device: cuda:0, output: ./logs/FedAvg/CIFAR10_resnet18/iid/CIFAR10_resnet18_iid_Gaussian_TrimmedMean_30_5_0.02_FedAvg.txt
+
+Started on Wed Feb 18 07:41:37 2026
+Target indices caches to save time
+Data partitioned
+Clients and server are initialized
+Starting Training...
+Epoch 0  		Train Acc: 0.1016	Train loss: 0.0049	Test Acc: 0.1000	Test loss: 0.0046
+Epoch 1  		Train Acc: 0.0926	Train loss: 0.0045	Test Acc: 0.1000	Test loss: 0.0046
+Epoch 2  		Train Acc: 0.1082	Train loss: 0.0045	Test Acc: 0.1000	Test loss: 0.0046
+Epoch 3  		Train Acc: 0.0871	Train loss: 0.0045	Test Acc: 0.1000	Test loss: 0.0046
+Epoch 4  		Train Acc: 0.0910	Train loss: 0.0045	Test Acc: 0.1000	Test loss: 0.0046
+Epoch 5  		Train Acc: 0.1082	Train loss: 0.0045	Test Acc: 0.1000	Test loss: 0.0046
+Epoch 6  		Train Acc: 0.1031	Train loss: 0.0045	Test Acc: 0.1000	Test loss: 0.0046
+Epoch 7  		Train Acc: 0.1004	Train loss: 0.0045	Test Acc: 0.1000	Test loss: 0.0046
+Epoch 8  		Train Acc: 0.1035	Train loss: 0.0045	Test Acc: 0.1000	Test loss: 0.0046
+Epoch 9  		Train Acc: 0.0977	Train loss: 0.0045	Test Acc: 0.1000	Test loss: 0.0046
+Epoch 10 		Train Acc: 0.1023	Train loss: 0.0045	Test Acc: 0.1000	Test loss: 0.0046
+Epoch 11 		Train Acc: 0.0867	Train loss: 0.0045	Test Acc: 0.1000	Test loss: 0.0046
+Epoch 12 		Train Acc: 0.0980	Train loss: 0.0045	Test Acc: 0.1000	Test loss: 0.0046
+Epoch 13 		Train Acc: 0.0949	Train loss: 0.0045	Test Acc: 0.1000	Test loss: 0.0046
+Epoch 14 		Train Acc: 0.1148	Train loss: 0.0045	Test Acc: 0.1000	Test loss: 0.0046
+Epoch 15 		Train Acc: 0.0953	Train loss: 0.0045	Test Acc: 0.1000	Test loss: 0.0046
+Epoch 16 		Train Acc: 0.1090	Train loss: 0.0045	Test Acc: 0.1000	Test loss: 0.0046
+Epoch 17 		Train Acc: 0.0934	Train loss: 0.0045	Test Acc: 0.1000	Test loss: 0.0046
+Epoch 18 		Train Acc: 0.1090	Train loss: 0.0045	Test Acc: 0.1000	Test loss: 0.0046
+Epoch 19 		Train Acc: 0.0926	Train loss: 0.0085	Test Acc: 0.1000	Test loss: 0.0046
+Epoch 20 		Train Acc: 0.0973	Train loss: 0.0045	Test Acc: 0.1000	Test loss: 0.0046
+Epoch 21 		Train Acc: 0.1004	Train loss: 0.0045	Test Acc: 0.1000	Test loss: 0.0046
+Epoch 22 		Train Acc: 0.1078	Train loss: 0.0045	Test Acc: 0.1000	Test loss: 0.0046
+Epoch 23 		Train Acc: 0.1016	Train loss: 0.0045	Test Acc: 0.1000	Test loss: 0.0046
+Epoch 24 		Train Acc: 0.1027	Train loss: 0.0045	Test Acc: 0.1000	Test loss: 0.0046
+Epoch 25 		Train Acc: 0.1008	Train loss: 0.0045	Test Acc: 0.1000	Test loss: 0.0046
+Epoch 26 		Train Acc: 0.1000	Train loss: 0.0045	Test Acc: 0.1000	Test loss: 0.0046
+Epoch 27 		Train Acc: 0.1059	Train loss: 0.0045	Test Acc: 0.1000	Test loss: 0.0046
+Epoch 28 		Train Acc: 0.1043	Train loss: 0.0045	Test Acc: 0.1000	Test loss: 0.0046
+Epoch 29 		Train Acc: 0.0984	Train loss: 0.0045	Test Acc: 0.1000	Test loss: 0.0046
+Training finished on Wed Feb 18 07:44:47 2026 using 3 minutes and 10 seconds in total.

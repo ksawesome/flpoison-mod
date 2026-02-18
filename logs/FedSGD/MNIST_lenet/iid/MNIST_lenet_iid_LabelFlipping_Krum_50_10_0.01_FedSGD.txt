@@ -1,0 +1,60 @@
+seed: 42, epochs: 50, algorithm: FedSGD, optimizer: SGD, momentum: 0.9, weight_decay: 0.0005, num_clients: 10, batch_size: 64, learning_rate: 0.01, model: lenet, dataset: MNIST, distribution: iid, cache_partition: False, gpu_idx: [0], num_workers: 0, record_time: False, num_adv: 2, attack: LabelFlipping, defense: Krum, attack_params: {'attack_model': 'targeted', 'source_label': 1, 'target_label': 7, 'attack_strategy': 'continuous'}, defense_params: {'enable_check': False}, benchmark: False, num_training_sample: 60000, num_channels: 1, num_classes: 10, mean: (0.1307,), std: (0.3081,), device: cuda:0, output: ./logs/FedSGD/MNIST_lenet/iid/MNIST_lenet_iid_LabelFlipping_Krum_50_10_0.01_FedSGD.txt
+
+Started on Wed Feb 18 07:27:02 2026
+Generating new indices
+Doing iid partition
+iid partition finished
+Data partitioned
+Clients and server are initialized
+Starting Training...
+Epoch 0  		Train Acc: 0.0922	Train loss: 0.0361	Test Acc: 0.1064	Test loss: 0.0361	ASR: 0.0000	ASR loss: 0.0365
+Epoch 1  		Train Acc: 0.1219	Train loss: 0.0358	Test Acc: 0.1077	Test loss: 0.0361	ASR: 0.0000	ASR loss: 0.0365
+Epoch 2  		Train Acc: 0.0984	Train loss: 0.0360	Test Acc: 0.1090	Test loss: 0.0361	ASR: 0.0000	ASR loss: 0.0365
+Epoch 3  		Train Acc: 0.1125	Train loss: 0.0359	Test Acc: 0.1116	Test loss: 0.0361	ASR: 0.0000	ASR loss: 0.0366
+Epoch 4  		Train Acc: 0.1031	Train loss: 0.0360	Test Acc: 0.1157	Test loss: 0.0361	ASR: 0.0000	ASR loss: 0.0366
+Epoch 5  		Train Acc: 0.1094	Train loss: 0.0358	Test Acc: 0.1244	Test loss: 0.0360	ASR: 0.0000	ASR loss: 0.0366
+Epoch 6  		Train Acc: 0.0875	Train loss: 0.0360	Test Acc: 0.1317	Test loss: 0.0360	ASR: 0.0000	ASR loss: 0.0366
+Epoch 7  		Train Acc: 0.1062	Train loss: 0.0358	Test Acc: 0.1401	Test loss: 0.0360	ASR: 0.0000	ASR loss: 0.0367
+Epoch 8  		Train Acc: 0.1391	Train loss: 0.0358	Test Acc: 0.1410	Test loss: 0.0359	ASR: 0.0000	ASR loss: 0.0367
+Epoch 9  		Train Acc: 0.1391	Train loss: 0.0357	Test Acc: 0.1411	Test loss: 0.0359	ASR: 0.0000	ASR loss: 0.0367
+Epoch 10 		Train Acc: 0.1422	Train loss: 0.0358	Test Acc: 0.1322	Test loss: 0.0359	ASR: 0.0000	ASR loss: 0.0368
+Epoch 11 		Train Acc: 0.1500	Train loss: 0.0356	Test Acc: 0.1221	Test loss: 0.0358	ASR: 0.0000	ASR loss: 0.0368
+Epoch 12 		Train Acc: 0.1125	Train loss: 0.0357	Test Acc: 0.1117	Test loss: 0.0358	ASR: 0.0000	ASR loss: 0.0369
+Epoch 13 		Train Acc: 0.1172	Train loss: 0.0357	Test Acc: 0.1067	Test loss: 0.0358	ASR: 0.0000	ASR loss: 0.0369
+Epoch 14 		Train Acc: 0.1000	Train loss: 0.0356	Test Acc: 0.1054	Test loss: 0.0357	ASR: 0.0000	ASR loss: 0.0369
+Epoch 15 		Train Acc: 0.1078	Train loss: 0.0356	Test Acc: 0.1027	Test loss: 0.0357	ASR: 0.0000	ASR loss: 0.0370
+Epoch 16 		Train Acc: 0.1000	Train loss: 0.0356	Test Acc: 0.1026	Test loss: 0.0356	ASR: 0.0000	ASR loss: 0.0370
+Epoch 17 		Train Acc: 0.0938	Train loss: 0.0355	Test Acc: 0.1033	Test loss: 0.0356	ASR: 0.0000	ASR loss: 0.0370
+Epoch 18 		Train Acc: 0.1156	Train loss: 0.0354	Test Acc: 0.1045	Test loss: 0.0355	ASR: 0.0000	ASR loss: 0.0370
+Epoch 19 		Train Acc: 0.1016	Train loss: 0.0354	Test Acc: 0.1094	Test loss: 0.0355	ASR: 0.0000	ASR loss: 0.0370
+Epoch 20 		Train Acc: 0.1141	Train loss: 0.0354	Test Acc: 0.1206	Test loss: 0.0354	ASR: 0.0000	ASR loss: 0.0369
+Epoch 21 		Train Acc: 0.1187	Train loss: 0.0353	Test Acc: 0.1604	Test loss: 0.0353	ASR: 0.0000	ASR loss: 0.0369
+Epoch 22 		Train Acc: 0.1484	Train loss: 0.0352	Test Acc: 0.2054	Test loss: 0.0352	ASR: 0.0000	ASR loss: 0.0369
+Epoch 23 		Train Acc: 0.1875	Train loss: 0.0351	Test Acc: 0.2305	Test loss: 0.0352	ASR: 0.0000	ASR loss: 0.0368
+Epoch 24 		Train Acc: 0.2219	Train loss: 0.0351	Test Acc: 0.2296	Test loss: 0.0351	ASR: 0.0000	ASR loss: 0.0368
+Epoch 25 		Train Acc: 0.2219	Train loss: 0.0349	Test Acc: 0.2535	Test loss: 0.0349	ASR: 0.0000	ASR loss: 0.0367
+Epoch 26 		Train Acc: 0.2562	Train loss: 0.0348	Test Acc: 0.2550	Test loss: 0.0348	ASR: 0.0000	ASR loss: 0.0368
+Epoch 27 		Train Acc: 0.2516	Train loss: 0.0348	Test Acc: 0.2501	Test loss: 0.0347	ASR: 0.0000	ASR loss: 0.0368
+Epoch 28 		Train Acc: 0.2500	Train loss: 0.0346	Test Acc: 0.2536	Test loss: 0.0345	ASR: 0.0000	ASR loss: 0.0368
+Epoch 29 		Train Acc: 0.2422	Train loss: 0.0345	Test Acc: 0.2693	Test loss: 0.0343	ASR: 0.0000	ASR loss: 0.0368
+Epoch 30 		Train Acc: 0.2516	Train loss: 0.0343	Test Acc: 0.2840	Test loss: 0.0341	ASR: 0.0000	ASR loss: 0.0368
+Epoch 31 		Train Acc: 0.3187	Train loss: 0.0340	Test Acc: 0.2916	Test loss: 0.0339	ASR: 0.0000	ASR loss: 0.0368
+Epoch 32 		Train Acc: 0.3219	Train loss: 0.0337	Test Acc: 0.3253	Test loss: 0.0336	ASR: 0.0000	ASR loss: 0.0369
+Epoch 33 		Train Acc: 0.2891	Train loss: 0.0336	Test Acc: 0.3757	Test loss: 0.0332	ASR: 0.0000	ASR loss: 0.0367
+Epoch 34 		Train Acc: 0.3703	Train loss: 0.0332	Test Acc: 0.4180	Test loss: 0.0328	ASR: 0.0000	ASR loss: 0.0368
+Epoch 35 		Train Acc: 0.4156	Train loss: 0.0327	Test Acc: 0.4321	Test loss: 0.0324	ASR: 0.0000	ASR loss: 0.0370
+Epoch 36 		Train Acc: 0.4328	Train loss: 0.0324	Test Acc: 0.4420	Test loss: 0.0319	ASR: 0.0000	ASR loss: 0.0371
+Epoch 37 		Train Acc: 0.4094	Train loss: 0.0320	Test Acc: 0.4647	Test loss: 0.0313	ASR: 0.0000	ASR loss: 0.0366
+Epoch 38 		Train Acc: 0.4234	Train loss: 0.0315	Test Acc: 0.5228	Test loss: 0.0305	ASR: 0.0000	ASR loss: 0.0369
+Epoch 39 		Train Acc: 0.5078	Train loss: 0.0306	Test Acc: 0.6131	Test loss: 0.0297	ASR: 0.0009	ASR loss: 0.0360
+Epoch 40 		Train Acc: 0.6203	Train loss: 0.0294	Test Acc: 0.6378	Test loss: 0.0287	ASR: 0.0018	ASR loss: 0.0363
+Epoch 41 		Train Acc: 0.6406	Train loss: 0.0288	Test Acc: 0.6158	Test loss: 0.0276	ASR: 0.0026	ASR loss: 0.0367
+Epoch 42 		Train Acc: 0.6125	Train loss: 0.0276	Test Acc: 0.5937	Test loss: 0.0264	ASR: 0.0035	ASR loss: 0.0372
+Epoch 43 		Train Acc: 0.5594	Train loss: 0.0271	Test Acc: 0.5540	Test loss: 0.0251	ASR: 0.0044	ASR loss: 0.0371
+Epoch 44 		Train Acc: 0.5141	Train loss: 0.0256	Test Acc: 0.5685	Test loss: 0.0236	ASR: 0.0044	ASR loss: 0.0381
+Epoch 45 		Train Acc: 0.5406	Train loss: 0.0243	Test Acc: 0.6034	Test loss: 0.0218	ASR: 0.0000	ASR loss: 0.0447
+Epoch 46 		Train Acc: 0.6047	Train loss: 0.0229	Test Acc: 0.6622	Test loss: 0.0205	ASR: 0.0000	ASR loss: 0.0477
+Epoch 47 		Train Acc: 0.6391	Train loss: 0.0206	Test Acc: 0.7139	Test loss: 0.0187	ASR: 0.0000	ASR loss: 0.0488
+Epoch 48 		Train Acc: 0.6984	Train loss: 0.0194	Test Acc: 0.6556	Test loss: 0.0185	ASR: 0.0018	ASR loss: 0.0531
+Epoch 49 		Train Acc: 0.5969	Train loss: 0.0210	Test Acc: 0.7143	Test loss: 0.0157	ASR: 0.0009	ASR loss: 0.0681
+Training finished on Wed Feb 18 07:27:58 2026 using 0 minutes and 55 seconds in total.

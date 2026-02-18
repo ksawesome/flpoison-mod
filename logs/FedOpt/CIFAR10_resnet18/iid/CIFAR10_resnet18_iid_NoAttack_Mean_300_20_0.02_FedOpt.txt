@@ -1,0 +1,26 @@
+seed: 4, epochs: 300, algorithm: FedOpt, optimizer: SGD, momentum: 0.9, weight_decay: 0.0005, lr_scheduler: MultiStepLR, milestones: [250], num_clients: 20, batch_size: 64, learning_rate: 0.02, local_epochs: 5, model: resnet18, dataset: CIFAR10, distribution: iid, im_iid_gamma: 0.01, tail_cls_from: 4, dirichlet_alpha: 0.5, cache_partition: False, gpu_idx: [0], num_workers: 0, record_time: False, num_adv: 4, attack: NoAttack, defense: Mean, attack_params: None, defense_params: None, benchmark: False, num_training_sample: 50000, num_channels: 3, num_classes: 10, mean: (0.4914, 0.4822, 0.4465), std: (0.247, 0.243, 0.261), device: cuda:0, output: ./logs/FedOpt/CIFAR10_resnet18/iid/CIFAR10_resnet18_iid_NoAttack_Mean_300_20_0.02_FedOpt.txt
+
+Started on Wed Feb 18 07:31:40 2026
+Generating new indices
+Doing iid partition
+iid partition finished
+Data partitioned
+Clients and server are initialized
+Starting Training...
+Epoch 0  		Train Acc: 0.1491	Train loss: 0.0366	Test Acc: 0.1000	Test loss: 0.0362
+Epoch 1  		Train Acc: 0.2188	Train loss: 0.0335	Test Acc: 0.1170	Test loss: 0.0375
+Epoch 2  		Train Acc: 0.2545	Train loss: 0.0325	Test Acc: 0.1109	Test loss: 0.0425
+Epoch 3  		Train Acc: 0.3006	Train loss: 0.0308	Test Acc: 0.1230	Test loss: 0.0422
+Epoch 4  		Train Acc: 0.3239	Train loss: 0.0293	Test Acc: 0.1786	Test loss: 0.0348
+Epoch 5  		Train Acc: 0.3433	Train loss: 0.0280	Test Acc: 0.2866	Test loss: 0.0299
+Epoch 6  		Train Acc: 0.3795	Train loss: 0.0265	Test Acc: 0.4021	Test loss: 0.0255
+Epoch 7  		Train Acc: 0.3933	Train loss: 0.1103	Test Acc: 0.4704	Test loss: 0.0223
+Epoch 8  		Train Acc: 0.3620	Train loss: 0.0301	Test Acc: 0.4214	Test loss: 0.0242
+Epoch 9  		Train Acc: 0.4006	Train loss: 0.0263	Test Acc: 0.4520	Test loss: 0.0233
+Epoch 10 		Train Acc: 0.4420	Train loss: 0.0242	Test Acc: 0.4589	Test loss: 0.0234
+Epoch 11 		Train Acc: 0.4333	Train loss: 0.0245	Test Acc: 0.5154	Test loss: 0.0207
+Epoch 12 		Train Acc: 0.4648	Train loss: 0.0230	Test Acc: 0.5483	Test loss: 0.0192
+Epoch 13 		Train Acc: 0.4833	Train loss: 0.0222	Test Acc: 0.5307	Test loss: 0.0198
+Epoch 14 		Train Acc: 0.4948	Train loss: 0.0218	Test Acc: 0.5583	Test loss: 0.0189
+Epoch 15 		Train Acc: 0.4706	Train loss: 0.1053	Test Acc: 0.5482	Test loss: 0.0193
+Epoch 16 		Train Acc: 0.4419	Train loss: 0.0260	Test Acc: 0.5461	Test loss: 0.0195

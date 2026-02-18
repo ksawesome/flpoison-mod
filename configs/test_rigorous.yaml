@@ -1,0 +1,40 @@
+# Rigorous test configuration for GPU verification
+seed: 42
+epochs: 50  # Reduced for testing but sufficient to see trends
+algorithm: FedSGD
+optimizer: SGD
+momentum: 0.9
+weight_decay: 5.0e-4
+num_clients: 20  # Reduced number of clients for faster test
+batch_size: 64
+learning_rate: 0.01
+model: lenet
+dataset: MNIST
+distribution: iid
+cache_partition: False
+gpu_idx: [0]  # Use GPU 0
+num_workers: 2
+record_time: True
+
+# Attack and defense configuration - comprehensive
+num_adv: 0.2  # 20% of clients are adversaries
+
+# Test 4 different attack-defense combinations
+attacks:
+    - attack: NoAttack
+    - attack: Gaussian
+      attack_params:
+          noise_mean: 0
+          noise_std: 1
+    - attack: IPM
+      attack_params:
+          scaling_factor: 0.5
+    - attack: Mimic
+      attack_params:
+          choice: 0
+
+defenses:
+    - defense: Mean
+    - defense: Median
+    - defense: Krum
+    - defense: SignGuard
